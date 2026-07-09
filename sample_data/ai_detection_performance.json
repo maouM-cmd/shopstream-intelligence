@@ -1,0 +1,442 @@
+[
+  {
+    "timestamp": "2026-07-09T20:13:16.911323Z",
+    "frame_id": "frame_1000",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 103
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:18:16.911323Z",
+    "frame_id": "frame_1001",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 142
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:15:16.911323Z",
+    "frame_id": "frame_1002",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 110
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:22:16.911323Z",
+    "frame_id": "frame_1003",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 178
+    },
+    "detection": {
+      "confidence_avg": 0.95
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:25:16.911323Z",
+    "frame_id": "frame_1004",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 101
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:33:16.911323Z",
+    "frame_id": "frame_1005",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 163
+    },
+    "detection": {
+      "confidence_avg": 0.95
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:28:16.911323Z",
+    "frame_id": "frame_1006",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 117
+    },
+    "detection": {
+      "confidence_avg": 0.93
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:38:16.911323Z",
+    "frame_id": "frame_1007",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 159
+    },
+    "detection": {
+      "confidence_avg": 0.94
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:35:16.911323Z",
+    "frame_id": "frame_1008",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 122
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:44:16.911323Z",
+    "frame_id": "frame_1009",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 157
+    },
+    "detection": {
+      "confidence_avg": 0.9
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:47:16.911323Z",
+    "frame_id": "frame_1010",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 111
+    },
+    "detection": {
+      "confidence_avg": 0.9
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:43:16.911323Z",
+    "frame_id": "frame_1011",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 162
+    },
+    "detection": {
+      "confidence_avg": 0.93
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:54:16.911323Z",
+    "frame_id": "frame_1012",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 113
+    },
+    "detection": {
+      "confidence_avg": 0.94
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:55:16.911323Z",
+    "frame_id": "frame_1013",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 164
+    },
+    "detection": {
+      "confidence_avg": 0.89
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:55:16.911323Z",
+    "frame_id": "frame_1014",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 110
+    },
+    "detection": {
+      "confidence_avg": 0.93
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:58:16.911323Z",
+    "frame_id": "frame_1015",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 153
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:05:16.911323Z",
+    "frame_id": "frame_1016",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 119
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:05:16.911323Z",
+    "frame_id": "frame_1017",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 165
+    },
+    "detection": {
+      "confidence_avg": 0.93
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:08:16.911323Z",
+    "frame_id": "frame_1018",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 98
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:07:16.911323Z",
+    "frame_id": "frame_1019",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 161
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:15:16.911323Z",
+    "frame_id": "frame_1020",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 110
+    },
+    "detection": {
+      "confidence_avg": 0.91
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:12:16.911323Z",
+    "frame_id": "frame_1021",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 169
+    },
+    "detection": {
+      "confidence_avg": 0.94
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:17:16.911323Z",
+    "frame_id": "frame_1022",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 108
+    },
+    "detection": {
+      "confidence_avg": 0.88
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:22:16.911323Z",
+    "frame_id": "frame_1023",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 167
+    },
+    "detection": {
+      "confidence_avg": 0.96
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:20:16.911323Z",
+    "frame_id": "frame_1024",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 107
+    },
+    "detection": {
+      "confidence_avg": 0.91
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:26:16.911323Z",
+    "frame_id": "frame_1025",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 171
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:28:16.911323Z",
+    "frame_id": "frame_1026",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 115
+    },
+    "detection": {
+      "confidence_avg": 0.91
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:38:16.911323Z",
+    "frame_id": "frame_1027",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 160
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:33:16.911323Z",
+    "frame_id": "frame_1028",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 109
+    },
+    "detection": {
+      "confidence_avg": 0.93
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:38:16.911323Z",
+    "frame_id": "frame_1029",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 162
+    },
+    "detection": {
+      "confidence_avg": 0.91
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:44:16.911323Z",
+    "frame_id": "frame_1030",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 112
+    },
+    "detection": {
+      "confidence_avg": 0.89
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:49:16.911323Z",
+    "frame_id": "frame_1031",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 182
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:49:16.911323Z",
+    "frame_id": "frame_1032",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 95
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:52:16.911323Z",
+    "frame_id": "frame_1033",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 150
+    },
+    "detection": {
+      "confidence_avg": 0.94
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:59:16.911323Z",
+    "frame_id": "frame_1034",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 128
+    },
+    "detection": {
+      "confidence_avg": 0.93
+    }
+  },
+  {
+    "timestamp": "2026-07-09T22:02:16.911323Z",
+    "frame_id": "frame_1035",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 155
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T22:00:16.911323Z",
+    "frame_id": "frame_1036",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 125
+    },
+    "detection": {
+      "confidence_avg": 0.9
+    }
+  },
+  {
+    "timestamp": "2026-07-09T22:01:16.911323Z",
+    "frame_id": "frame_1037",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 174
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T22:11:16.911323Z",
+    "frame_id": "frame_1038",
+    "api": {
+      "service": "Gemini Live",
+      "latency_ms": 105
+    },
+    "detection": {
+      "confidence_avg": 0.92
+    }
+  },
+  {
+    "timestamp": "2026-07-09T22:07:16.911323Z",
+    "frame_id": "frame_1039",
+    "api": {
+      "service": "Google Lens",
+      "latency_ms": 146
+    },
+    "detection": {
+      "confidence_avg": 0.93
+    }
+  }
+]

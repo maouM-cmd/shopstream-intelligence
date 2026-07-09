@@ -1,0 +1,327 @@
+[
+  {
+    "timestamp": "2026-07-09T20:16:16.911323Z",
+    "api": {
+      "target": "Uber Eats"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 244
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:28:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 232
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:33:16.911323Z",
+    "api": {
+      "target": "Uber Eats"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 128
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:42:16.911323Z",
+    "api": {
+      "target": "Uber Eats"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 342
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:31:16.911323Z",
+    "api": {
+      "target": "Mercari"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 229
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:48:16.911323Z",
+    "api": {
+      "target": "Mercari"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 309
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:39:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 364
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:49:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 273
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:07:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 437
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:08:16.911323Z",
+    "api": {
+      "target": "Mercari"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 396
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:58:16.911323Z",
+    "api": {
+      "target": "Mercari"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 311
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:19:16.911323Z",
+    "api": {
+      "target": "Uber Eats"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 137
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:20:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": false,
+      "latency_ms": 1291
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:17:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 407
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:24:16.911323Z",
+    "api": {
+      "target": "Uber Eats"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 238
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:42:16.911323Z",
+    "api": {
+      "target": "Mercari"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 437
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:33:16.911323Z",
+    "api": {
+      "target": "Uber Eats"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 433
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:49:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 133
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:39:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 243
+    },
+    "rate_limit": {
+      "hit": true
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:51:16.911323Z",
+    "api": {
+      "target": "Mercari"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 273
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:56:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 187
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:57:16.911323Z",
+    "api": {
+      "target": "Uber Eats"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 235
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T22:04:16.911323Z",
+    "api": {
+      "target": "ZOZOTOWN"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 243
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T22:11:16.911323Z",
+    "api": {
+      "target": "Mercari"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 337
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  },
+  {
+    "timestamp": "2026-07-09T22:13:16.911323Z",
+    "api": {
+      "target": "Mercari"
+    },
+    "scraping": {
+      "success": true,
+      "latency_ms": 408
+    },
+    "rate_limit": {
+      "hit": false
+    }
+  }
+]

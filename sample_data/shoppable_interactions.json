@@ -1,0 +1,132 @@
+[
+  {
+    "timestamp": "2026-07-09T20:23:51.911323Z",
+    "video_id": "vid_002",
+    "user_id": "usr_015",
+    "item_id": "item_895",
+    "detection": {
+      "method": "Gemini Live",
+      "confidence": 0.85
+    },
+    "user": {
+      "action": "cart"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:43:39.911323Z",
+    "video_id": "vid_004",
+    "user_id": "usr_041",
+    "item_id": "item_314",
+    "detection": {
+      "method": "Google Lens",
+      "confidence": 0.91
+    },
+    "user": {
+      "action": "click"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:28:30.911323Z",
+    "video_id": "vid_005",
+    "user_id": "usr_046",
+    "item_id": "item_482",
+    "detection": {
+      "method": "Gemini Live",
+      "confidence": 0.93
+    },
+    "user": {
+      "action": "click"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:54:49.911323Z",
+    "video_id": "vid_005",
+    "user_id": "usr_010",
+    "item_id": "item_857",
+    "detection": {
+      "method": "Google Lens",
+      "confidence": 0.92
+    },
+    "user": {
+      "action": "cart"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:50:55.911323Z",
+    "video_id": "vid_005",
+    "user_id": "usr_034",
+    "item_id": "item_183",
+    "detection": {
+      "method": "Gemini Live",
+      "confidence": 0.88
+    },
+    "user": {
+      "action": "click"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:41:19.911323Z",
+    "video_id": "vid_001",
+    "user_id": "usr_009",
+    "item_id": "item_605",
+    "detection": {
+      "method": "Google Lens",
+      "confidence": 0.86
+    },
+    "user": {
+      "action": "click"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:41:43.911323Z",
+    "video_id": "vid_004",
+    "user_id": "usr_045",
+    "item_id": "item_797",
+    "detection": {
+      "method": "Gemini Live",
+      "confidence": 0.9
+    },
+    "user": {
+      "action": "cart"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:50:18.911323Z",
+    "video_id": "vid_003",
+    "user_id": "usr_014",
+    "item_id": "item_792",
+    "detection": {
+      "method": "Google Lens",
+      "confidence": 0.88
+    },
+    "user": {
+      "action": "click"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:08:53.911323Z",
+    "video_id": "vid_003",
+    "user_id": "usr_049",
+    "item_id": "item_704",
+    "detection": {
+      "method": "Gemini Live",
+      "confidence": 0.9
+    },
+    "user": {
+      "action": "click"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:57:29.911323Z",
+    "video_id": "vid_005",
+    "user_id": "usr_007",
+    "item_id": "item_870",
+    "detection": {
+      "method": "Google Lens",
+      "confidence": 0.9
+    },
+    "user": {
+      "action": "cart"
+    }
+  }
+]

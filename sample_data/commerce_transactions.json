@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": "2026-07-09T20:25:31.911323Z",
+    "transaction": {
+      "id": "tx_2a21e6e1",
+      "status": "completed",
+      "amount": 13691
+    },
+    "commerce": {
+      "platform": "ZOZOTOWN"
+    },
+    "user_id": "usr_015"
+  },
+  {
+    "timestamp": "2026-07-09T20:44:39.911323Z",
+    "transaction": {
+      "id": "tx_f51bdaf5",
+      "status": "completed",
+      "amount": 4268
+    },
+    "commerce": {
+      "platform": "ZOZOTOWN"
+    },
+    "user_id": "usr_041"
+  },
+  {
+    "timestamp": "2026-07-09T20:29:40.911323Z",
+    "transaction": {
+      "id": "tx_4f842cb1",
+      "status": "completed",
+      "amount": 10334
+    },
+    "commerce": {
+      "platform": "Uber Eats"
+    },
+    "user_id": "usr_046"
+  },
+  {
+    "timestamp": "2026-07-09T20:55:54.911323Z",
+    "transaction": {
+      "id": "tx_9a8c42bd",
+      "status": "completed",
+      "amount": 5788
+    },
+    "commerce": {
+      "platform": "Uber Eats"
+    },
+    "user_id": "usr_010"
+  },
+  {
+    "timestamp": "2026-07-09T20:52:20.911323Z",
+    "transaction": {
+      "id": "tx_d6fae6a6",
+      "status": "completed",
+      "amount": 5981
+    },
+    "commerce": {
+      "platform": "ZOZOTOWN"
+    },
+    "user_id": "usr_034"
+  },
+  {
+    "timestamp": "2026-07-09T20:42:04.911323Z",
+    "transaction": {
+      "id": "tx_00beef93",
+      "status": "completed",
+      "amount": 4535
+    },
+    "commerce": {
+      "platform": "Mercari"
+    },
+    "user_id": "usr_009"
+  },
+  {
+    "timestamp": "2026-07-09T20:43:43.911323Z",
+    "transaction": {
+      "id": "tx_15136f59",
+      "status": "completed",
+      "amount": 13528
+    },
+    "commerce": {
+      "platform": "ZOZOTOWN"
+    },
+    "user_id": "usr_045"
+  },
+  {
+    "timestamp": "2026-07-09T20:51:33.911323Z",
+    "transaction": {
+      "id": "tx_e76f0746",
+      "status": "completed",
+      "amount": 7285
+    },
+    "commerce": {
+      "platform": "Mercari"
+    },
+    "user_id": "usr_014"
+  },
+  {
+    "timestamp": "2026-07-09T21:09:48.911323Z",
+    "transaction": {
+      "id": "tx_e2b2d948",
+      "status": "completed",
+      "amount": 6331
+    },
+    "commerce": {
+      "platform": "Mercari"
+    },
+    "user_id": "usr_049"
+  }
+]

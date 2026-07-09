@@ -1,0 +1,142 @@
+# ==========================================
+# ShopStream Intelligence - Elasticsearch Index Mappings
+# Use these definitions in Kibana Dev Tools Console to initialize the indices.
+# ==========================================
+
+# 1. Video Playback Metrics
+# Tracks player loading, buffering events, and audience retention metrics.
+PUT /video-playback-metrics
+{
+  "mappings": {
+    "properties": {
+      "timestamp": { "type": "date" },
+      "video_id": { "type": "keyword" },
+      "user_id": { "type": "keyword" },
+      "startup_time_ms": { "type": "integer" },
+      "buffer_events": { "type": "integer" },
+      "completion_rate": { "type": "float" }
+    }
+  }
+}
+
+# 2. Shoppable Interactions
+# Logs user interactions with the AI-detected shoppable hot-spots in videos.
+PUT /shoppable-interactions
+{
+  "mappings": {
+    "properties": {
+      "timestamp": { "type": "date" },
+      "video_id": { "type": "keyword" },
+      "user_id": { "type": "keyword" },
+      "item_id": { "type": "keyword" },
+      "detection": {
+        "properties": {
+          "method": { "type": "keyword" },
+          "confidence": { "type": "float" }
+        }
+      },
+      "user": {
+        "properties": {
+          "action": { "type": "keyword" }
+        }
+      }
+    }
+  }
+}
+
+# 3. AI Detection Performance
+# Monitors API latency and average confidence levels for Gemini Live and Google Lens.
+PUT /ai-detection-performance
+{
+  "mappings": {
+    "properties": {
+      "timestamp": { "type": "date" },
+      "frame_id": { "type": "keyword" },
+      "api": {
+        "properties": {
+          "service": { "type": "keyword" },
+          "latency_ms": { "type": "integer" }
+        }
+      },
+      "detection": {
+        "properties": {
+          "confidence_avg": { "type": "float" }
+        }
+      }
+    }
+  }
+}
+
+# 4. External API Scraping
+# Monitors health and rate limits of connections to external EC APIs like ZOZOTOWN, Mercari, and Uber Eats.
+PUT /external-api-scraping
+{
+  "mappings": {
+    "properties": {
+      "timestamp": { "type": "date" },
+      "api": {
+        "properties": {
+          "target": { "type": "keyword" }
+        }
+      },
+      "scraping": {
+        "properties": {
+          "success": { "type": "boolean" },
+          "latency_ms": { "type": "integer" }
+        }
+      },
+      "rate_limit": {
+        "properties": {
+          "hit": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}
+
+# 5. Commerce Transactions
+# Records finalized purchases and tracks conversion platforms.
+PUT /commerce-transactions
+{
+  "mappings": {
+    "properties": {
+      "timestamp": { "type": "date" },
+      "transaction": {
+        "properties": {
+          "id": { "type": "keyword" },
+          "status": { "type": "keyword" },
+          "amount": { "type": "integer" }
+        }
+      },
+      "commerce": {
+        "properties": {
+          "platform": { "type": "keyword" }
+        }
+      },
+      "user_id": { "type": "keyword" }
+    }
+  }
+}
+
+# 6. Revenue Attribution
+# Tracks commissions earned by content creators, attributed to specific interactive touchpoints.
+PUT /revenue-attribution
+{
+  "mappings": {
+    "properties": {
+      "timestamp": { "type": "date" },
+      "transaction_id": { "type": "keyword" },
+      "creator_id": { "type": "keyword" },
+      "revenue": {
+        "properties": {
+          "commission_amount": { "type": "integer" }
+        }
+      },
+      "attribution": {
+        "properties": {
+          "touchpoint": { "type": "keyword" }
+        }
+      }
+    }
+  }
+}

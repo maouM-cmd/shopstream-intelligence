@@ -1,0 +1,226 @@
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T20:20:16.911323Z", "video_id": "vid_002", "user_id": "usr_046", "startup_time_ms": 840, "buffer_events": 0, "completion_rate": 1.0}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T20:39:16.911323Z", "video_id": "vid_004", "user_id": "usr_025", "startup_time_ms": 840, "buffer_events": 1, "completion_rate": 1.0}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T20:27:16.911323Z", "video_id": "vid_005", "user_id": "usr_018", "startup_time_ms": 1010, "buffer_events": 1, "completion_rate": 1.0}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T20:52:16.911323Z", "video_id": "vid_005", "user_id": "usr_017", "startup_time_ms": 830, "buffer_events": 0, "completion_rate": 1.0}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T20:46:16.911323Z", "video_id": "vid_005", "user_id": "usr_027", "startup_time_ms": 730, "buffer_events": 2, "completion_rate": 0.6}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T20:38:16.911323Z", "video_id": "vid_001", "user_id": "usr_025", "startup_time_ms": 860, "buffer_events": 2, "completion_rate": 0.5}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T20:41:16.911323Z", "video_id": "vid_004", "user_id": "usr_024", "startup_time_ms": 710, "buffer_events": 1, "completion_rate": 1.0}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T20:49:16.911323Z", "video_id": "vid_003", "user_id": "usr_049", "startup_time_ms": 820, "buffer_events": 2, "completion_rate": 1.0}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T21:07:16.911323Z", "video_id": "vid_003", "user_id": "usr_031", "startup_time_ms": 750, "buffer_events": 0, "completion_rate": 0.75}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T20:54:16.911323Z", "video_id": "vid_005", "user_id": "usr_048", "startup_time_ms": 950, "buffer_events": 1, "completion_rate": 0.9}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T21:19:16.911323Z", "video_id": "vid_003", "user_id": "usr_036", "startup_time_ms": 880, "buffer_events": 3, "completion_rate": 0.95}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T21:25:16.911323Z", "video_id": "vid_002", "user_id": "usr_049", "startup_time_ms": 900, "buffer_events": 1, "completion_rate": 0.55}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T21:37:16.911323Z", "video_id": "vid_002", "user_id": "usr_031", "startup_time_ms": 920, "buffer_events": 1, "completion_rate": 0.2}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T21:40:16.911323Z", "video_id": "vid_005", "user_id": "usr_008", "startup_time_ms": 860, "buffer_events": 1, "completion_rate": 1.0}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T21:35:16.911323Z", "video_id": "vid_005", "user_id": "usr_043", "startup_time_ms": 970, "buffer_events": 2, "completion_rate": 1.0}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T21:29:16.911323Z", "video_id": "vid_005", "user_id": "usr_024", "startup_time_ms": 850, "buffer_events": 3, "completion_rate": 0.65}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T21:28:16.911323Z", "video_id": "vid_003", "user_id": "usr_036", "startup_time_ms": 870, "buffer_events": 0, "completion_rate": 0.15}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T22:03:16.911323Z", "video_id": "vid_004", "user_id": "usr_044", "startup_time_ms": 850, "buffer_events": 2, "completion_rate": 0.7}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T21:56:16.911323Z", "video_id": "vid_004", "user_id": "usr_028", "startup_time_ms": 800, "buffer_events": 0, "completion_rate": 0.85}
+{"index": {"_index": "video-playback-metrics"}}
+{"timestamp": "2026-07-09T22:10:16.911323Z", "video_id": "vid_004", "user_id": "usr_018", "startup_time_ms": 780, "buffer_events": 1, "completion_rate": 0.8}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T20:23:51.911323Z", "video_id": "vid_002", "user_id": "usr_015", "item_id": "item_895", "detection": {"method": "Gemini Live", "confidence": 0.85}, "user": {"action": "cart"}}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T20:43:39.911323Z", "video_id": "vid_004", "user_id": "usr_041", "item_id": "item_314", "detection": {"method": "Google Lens", "confidence": 0.91}, "user": {"action": "click"}}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T20:28:30.911323Z", "video_id": "vid_005", "user_id": "usr_046", "item_id": "item_482", "detection": {"method": "Gemini Live", "confidence": 0.93}, "user": {"action": "click"}}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T20:54:49.911323Z", "video_id": "vid_005", "user_id": "usr_010", "item_id": "item_857", "detection": {"method": "Google Lens", "confidence": 0.92}, "user": {"action": "cart"}}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T20:50:55.911323Z", "video_id": "vid_005", "user_id": "usr_034", "item_id": "item_183", "detection": {"method": "Gemini Live", "confidence": 0.88}, "user": {"action": "click"}}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T20:41:19.911323Z", "video_id": "vid_001", "user_id": "usr_009", "item_id": "item_605", "detection": {"method": "Google Lens", "confidence": 0.86}, "user": {"action": "click"}}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T20:41:43.911323Z", "video_id": "vid_004", "user_id": "usr_045", "item_id": "item_797", "detection": {"method": "Gemini Live", "confidence": 0.9}, "user": {"action": "cart"}}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T20:50:18.911323Z", "video_id": "vid_003", "user_id": "usr_014", "item_id": "item_792", "detection": {"method": "Google Lens", "confidence": 0.88}, "user": {"action": "click"}}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T21:08:53.911323Z", "video_id": "vid_003", "user_id": "usr_049", "item_id": "item_704", "detection": {"method": "Gemini Live", "confidence": 0.9}, "user": {"action": "click"}}
+{"index": {"_index": "shoppable-interactions"}}
+{"timestamp": "2026-07-09T20:57:29.911323Z", "video_id": "vid_005", "user_id": "usr_007", "item_id": "item_870", "detection": {"method": "Google Lens", "confidence": 0.9}, "user": {"action": "cart"}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:13:16.911323Z", "frame_id": "frame_1000", "api": {"service": "Gemini Live", "latency_ms": 103}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:18:16.911323Z", "frame_id": "frame_1001", "api": {"service": "Google Lens", "latency_ms": 142}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:15:16.911323Z", "frame_id": "frame_1002", "api": {"service": "Gemini Live", "latency_ms": 110}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:22:16.911323Z", "frame_id": "frame_1003", "api": {"service": "Google Lens", "latency_ms": 178}, "detection": {"confidence_avg": 0.95}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:25:16.911323Z", "frame_id": "frame_1004", "api": {"service": "Gemini Live", "latency_ms": 101}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:33:16.911323Z", "frame_id": "frame_1005", "api": {"service": "Google Lens", "latency_ms": 163}, "detection": {"confidence_avg": 0.95}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:28:16.911323Z", "frame_id": "frame_1006", "api": {"service": "Gemini Live", "latency_ms": 117}, "detection": {"confidence_avg": 0.93}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:38:16.911323Z", "frame_id": "frame_1007", "api": {"service": "Google Lens", "latency_ms": 159}, "detection": {"confidence_avg": 0.94}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:35:16.911323Z", "frame_id": "frame_1008", "api": {"service": "Gemini Live", "latency_ms": 122}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:44:16.911323Z", "frame_id": "frame_1009", "api": {"service": "Google Lens", "latency_ms": 157}, "detection": {"confidence_avg": 0.9}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:47:16.911323Z", "frame_id": "frame_1010", "api": {"service": "Gemini Live", "latency_ms": 111}, "detection": {"confidence_avg": 0.9}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:43:16.911323Z", "frame_id": "frame_1011", "api": {"service": "Google Lens", "latency_ms": 162}, "detection": {"confidence_avg": 0.93}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:54:16.911323Z", "frame_id": "frame_1012", "api": {"service": "Gemini Live", "latency_ms": 113}, "detection": {"confidence_avg": 0.94}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:55:16.911323Z", "frame_id": "frame_1013", "api": {"service": "Google Lens", "latency_ms": 164}, "detection": {"confidence_avg": 0.89}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:55:16.911323Z", "frame_id": "frame_1014", "api": {"service": "Gemini Live", "latency_ms": 110}, "detection": {"confidence_avg": 0.93}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T20:58:16.911323Z", "frame_id": "frame_1015", "api": {"service": "Google Lens", "latency_ms": 153}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:05:16.911323Z", "frame_id": "frame_1016", "api": {"service": "Gemini Live", "latency_ms": 119}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:05:16.911323Z", "frame_id": "frame_1017", "api": {"service": "Google Lens", "latency_ms": 165}, "detection": {"confidence_avg": 0.93}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:08:16.911323Z", "frame_id": "frame_1018", "api": {"service": "Gemini Live", "latency_ms": 98}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:07:16.911323Z", "frame_id": "frame_1019", "api": {"service": "Google Lens", "latency_ms": 161}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:15:16.911323Z", "frame_id": "frame_1020", "api": {"service": "Gemini Live", "latency_ms": 110}, "detection": {"confidence_avg": 0.91}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:12:16.911323Z", "frame_id": "frame_1021", "api": {"service": "Google Lens", "latency_ms": 169}, "detection": {"confidence_avg": 0.94}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:17:16.911323Z", "frame_id": "frame_1022", "api": {"service": "Gemini Live", "latency_ms": 108}, "detection": {"confidence_avg": 0.88}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:22:16.911323Z", "frame_id": "frame_1023", "api": {"service": "Google Lens", "latency_ms": 167}, "detection": {"confidence_avg": 0.96}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:20:16.911323Z", "frame_id": "frame_1024", "api": {"service": "Gemini Live", "latency_ms": 107}, "detection": {"confidence_avg": 0.91}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:26:16.911323Z", "frame_id": "frame_1025", "api": {"service": "Google Lens", "latency_ms": 171}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:28:16.911323Z", "frame_id": "frame_1026", "api": {"service": "Gemini Live", "latency_ms": 115}, "detection": {"confidence_avg": 0.91}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:38:16.911323Z", "frame_id": "frame_1027", "api": {"service": "Google Lens", "latency_ms": 160}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:33:16.911323Z", "frame_id": "frame_1028", "api": {"service": "Gemini Live", "latency_ms": 109}, "detection": {"confidence_avg": 0.93}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:38:16.911323Z", "frame_id": "frame_1029", "api": {"service": "Google Lens", "latency_ms": 162}, "detection": {"confidence_avg": 0.91}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:44:16.911323Z", "frame_id": "frame_1030", "api": {"service": "Gemini Live", "latency_ms": 112}, "detection": {"confidence_avg": 0.89}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:49:16.911323Z", "frame_id": "frame_1031", "api": {"service": "Google Lens", "latency_ms": 182}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:49:16.911323Z", "frame_id": "frame_1032", "api": {"service": "Gemini Live", "latency_ms": 95}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:52:16.911323Z", "frame_id": "frame_1033", "api": {"service": "Google Lens", "latency_ms": 150}, "detection": {"confidence_avg": 0.94}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T21:59:16.911323Z", "frame_id": "frame_1034", "api": {"service": "Gemini Live", "latency_ms": 128}, "detection": {"confidence_avg": 0.93}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T22:02:16.911323Z", "frame_id": "frame_1035", "api": {"service": "Google Lens", "latency_ms": 155}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T22:00:16.911323Z", "frame_id": "frame_1036", "api": {"service": "Gemini Live", "latency_ms": 125}, "detection": {"confidence_avg": 0.9}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T22:01:16.911323Z", "frame_id": "frame_1037", "api": {"service": "Google Lens", "latency_ms": 174}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T22:11:16.911323Z", "frame_id": "frame_1038", "api": {"service": "Gemini Live", "latency_ms": 105}, "detection": {"confidence_avg": 0.92}}
+{"index": {"_index": "ai-detection-performance"}}
+{"timestamp": "2026-07-09T22:07:16.911323Z", "frame_id": "frame_1039", "api": {"service": "Google Lens", "latency_ms": 146}, "detection": {"confidence_avg": 0.93}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T20:16:16.911323Z", "api": {"target": "Uber Eats"}, "scraping": {"success": true, "latency_ms": 244}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T20:28:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": true, "latency_ms": 232}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T20:33:16.911323Z", "api": {"target": "Uber Eats"}, "scraping": {"success": true, "latency_ms": 128}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T20:42:16.911323Z", "api": {"target": "Uber Eats"}, "scraping": {"success": true, "latency_ms": 342}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T20:31:16.911323Z", "api": {"target": "Mercari"}, "scraping": {"success": true, "latency_ms": 229}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T20:48:16.911323Z", "api": {"target": "Mercari"}, "scraping": {"success": true, "latency_ms": 309}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T20:39:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": true, "latency_ms": 364}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T20:49:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": true, "latency_ms": 273}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:07:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": true, "latency_ms": 437}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:08:16.911323Z", "api": {"target": "Mercari"}, "scraping": {"success": true, "latency_ms": 396}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T20:58:16.911323Z", "api": {"target": "Mercari"}, "scraping": {"success": true, "latency_ms": 311}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:19:16.911323Z", "api": {"target": "Uber Eats"}, "scraping": {"success": true, "latency_ms": 137}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:20:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": false, "latency_ms": 1291}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:17:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": true, "latency_ms": 407}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:24:16.911323Z", "api": {"target": "Uber Eats"}, "scraping": {"success": true, "latency_ms": 238}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:42:16.911323Z", "api": {"target": "Mercari"}, "scraping": {"success": true, "latency_ms": 437}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:33:16.911323Z", "api": {"target": "Uber Eats"}, "scraping": {"success": true, "latency_ms": 433}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:49:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": true, "latency_ms": 133}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:39:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": true, "latency_ms": 243}, "rate_limit": {"hit": true}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:51:16.911323Z", "api": {"target": "Mercari"}, "scraping": {"success": true, "latency_ms": 273}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:56:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": true, "latency_ms": 187}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T21:57:16.911323Z", "api": {"target": "Uber Eats"}, "scraping": {"success": true, "latency_ms": 235}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T22:04:16.911323Z", "api": {"target": "ZOZOTOWN"}, "scraping": {"success": true, "latency_ms": 243}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T22:11:16.911323Z", "api": {"target": "Mercari"}, "scraping": {"success": true, "latency_ms": 337}, "rate_limit": {"hit": false}}
+{"index": {"_index": "external-api-scraping"}}
+{"timestamp": "2026-07-09T22:13:16.911323Z", "api": {"target": "Mercari"}, "scraping": {"success": true, "latency_ms": 408}, "rate_limit": {"hit": false}}
+{"index": {"_index": "commerce-transactions"}}
+{"timestamp": "2026-07-09T20:25:31.911323Z", "transaction": {"id": "tx_2a21e6e1", "status": "completed", "amount": 13691}, "commerce": {"platform": "ZOZOTOWN"}, "user_id": "usr_015"}
+{"index": {"_index": "commerce-transactions"}}
+{"timestamp": "2026-07-09T20:44:39.911323Z", "transaction": {"id": "tx_f51bdaf5", "status": "completed", "amount": 4268}, "commerce": {"platform": "ZOZOTOWN"}, "user_id": "usr_041"}
+{"index": {"_index": "commerce-transactions"}}
+{"timestamp": "2026-07-09T20:29:40.911323Z", "transaction": {"id": "tx_4f842cb1", "status": "completed", "amount": 10334}, "commerce": {"platform": "Uber Eats"}, "user_id": "usr_046"}
+{"index": {"_index": "commerce-transactions"}}
+{"timestamp": "2026-07-09T20:55:54.911323Z", "transaction": {"id": "tx_9a8c42bd", "status": "completed", "amount": 5788}, "commerce": {"platform": "Uber Eats"}, "user_id": "usr_010"}
+{"index": {"_index": "commerce-transactions"}}
+{"timestamp": "2026-07-09T20:52:20.911323Z", "transaction": {"id": "tx_d6fae6a6", "status": "completed", "amount": 5981}, "commerce": {"platform": "ZOZOTOWN"}, "user_id": "usr_034"}
+{"index": {"_index": "commerce-transactions"}}
+{"timestamp": "2026-07-09T20:42:04.911323Z", "transaction": {"id": "tx_00beef93", "status": "completed", "amount": 4535}, "commerce": {"platform": "Mercari"}, "user_id": "usr_009"}
+{"index": {"_index": "commerce-transactions"}}
+{"timestamp": "2026-07-09T20:43:43.911323Z", "transaction": {"id": "tx_15136f59", "status": "completed", "amount": 13528}, "commerce": {"platform": "ZOZOTOWN"}, "user_id": "usr_045"}
+{"index": {"_index": "commerce-transactions"}}
+{"timestamp": "2026-07-09T20:51:33.911323Z", "transaction": {"id": "tx_e76f0746", "status": "completed", "amount": 7285}, "commerce": {"platform": "Mercari"}, "user_id": "usr_014"}
+{"index": {"_index": "commerce-transactions"}}
+{"timestamp": "2026-07-09T21:09:48.911323Z", "transaction": {"id": "tx_e2b2d948", "status": "completed", "amount": 6331}, "commerce": {"platform": "Mercari"}, "user_id": "usr_049"}
+{"index": {"_index": "revenue-attribution"}}
+{"timestamp": "2026-07-09T20:25:31.911323Z", "transaction_id": "tx_2a21e6e1", "creator_id": "creator_003", "revenue": {"commission_amount": 1279}, "attribution": {"touchpoint": "description"}}
+{"index": {"_index": "revenue-attribution"}}
+{"timestamp": "2026-07-09T20:44:39.911323Z", "transaction_id": "tx_f51bdaf5", "creator_id": "creator_002", "revenue": {"commission_amount": 367}, "attribution": {"touchpoint": "description"}}
+{"index": {"_index": "revenue-attribution"}}
+{"timestamp": "2026-07-09T20:29:40.911323Z", "transaction_id": "tx_4f842cb1", "creator_id": "creator_001", "revenue": {"commission_amount": 1076}, "attribution": {"touchpoint": "comment"}}
+{"index": {"_index": "revenue-attribution"}}
+{"timestamp": "2026-07-09T20:55:54.911323Z", "transaction_id": "tx_9a8c42bd", "creator_id": "creator_001", "revenue": {"commission_amount": 628}, "attribution": {"touchpoint": "video_overlay"}}
+{"index": {"_index": "revenue-attribution"}}
+{"timestamp": "2026-07-09T20:52:20.911323Z", "transaction_id": "tx_d6fae6a6", "creator_id": "creator_002", "revenue": {"commission_amount": 619}, "attribution": {"touchpoint": "video_overlay"}}
+{"index": {"_index": "revenue-attribution"}}
+{"timestamp": "2026-07-09T20:42:04.911323Z", "transaction_id": "tx_00beef93", "creator_id": "creator_004", "revenue": {"commission_amount": 418}, "attribution": {"touchpoint": "video_overlay"}}
+{"index": {"_index": "revenue-attribution"}}
+{"timestamp": "2026-07-09T20:43:43.911323Z", "transaction_id": "tx_15136f59", "creator_id": "creator_005", "revenue": {"commission_amount": 1593}, "attribution": {"touchpoint": "description"}}
+{"index": {"_index": "revenue-attribution"}}
+{"timestamp": "2026-07-09T20:51:33.911323Z", "transaction_id": "tx_e76f0746", "creator_id": "creator_003", "revenue": {"commission_amount": 745}, "attribution": {"touchpoint": "video_overlay"}}
+{"index": {"_index": "revenue-attribution"}}
+{"timestamp": "2026-07-09T21:09:48.911323Z", "transaction_id": "tx_e2b2d948", "creator_id": "creator_002", "revenue": {"commission_amount": 550}, "attribution": {"touchpoint": "video_overlay"}}

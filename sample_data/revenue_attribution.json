@@ -1,0 +1,101 @@
+[
+  {
+    "timestamp": "2026-07-09T20:25:31.911323Z",
+    "transaction_id": "tx_2a21e6e1",
+    "creator_id": "creator_003",
+    "revenue": {
+      "commission_amount": 1279
+    },
+    "attribution": {
+      "touchpoint": "description"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:44:39.911323Z",
+    "transaction_id": "tx_f51bdaf5",
+    "creator_id": "creator_002",
+    "revenue": {
+      "commission_amount": 367
+    },
+    "attribution": {
+      "touchpoint": "description"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:29:40.911323Z",
+    "transaction_id": "tx_4f842cb1",
+    "creator_id": "creator_001",
+    "revenue": {
+      "commission_amount": 1076
+    },
+    "attribution": {
+      "touchpoint": "comment"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:55:54.911323Z",
+    "transaction_id": "tx_9a8c42bd",
+    "creator_id": "creator_001",
+    "revenue": {
+      "commission_amount": 628
+    },
+    "attribution": {
+      "touchpoint": "video_overlay"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:52:20.911323Z",
+    "transaction_id": "tx_d6fae6a6",
+    "creator_id": "creator_002",
+    "revenue": {
+      "commission_amount": 619
+    },
+    "attribution": {
+      "touchpoint": "video_overlay"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:42:04.911323Z",
+    "transaction_id": "tx_00beef93",
+    "creator_id": "creator_004",
+    "revenue": {
+      "commission_amount": 418
+    },
+    "attribution": {
+      "touchpoint": "video_overlay"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:43:43.911323Z",
+    "transaction_id": "tx_15136f59",
+    "creator_id": "creator_005",
+    "revenue": {
+      "commission_amount": 1593
+    },
+    "attribution": {
+      "touchpoint": "description"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T20:51:33.911323Z",
+    "transaction_id": "tx_e76f0746",
+    "creator_id": "creator_003",
+    "revenue": {
+      "commission_amount": 745
+    },
+    "attribution": {
+      "touchpoint": "video_overlay"
+    }
+  },
+  {
+    "timestamp": "2026-07-09T21:09:48.911323Z",
+    "transaction_id": "tx_e2b2d948",
+    "creator_id": "creator_002",
+    "revenue": {
+      "commission_amount": 550
+    },
+    "attribution": {
+      "touchpoint": "video_overlay"
+    }
+  }
+]
